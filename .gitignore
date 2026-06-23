@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+*.virtualenv
+
+# Environment variables (NEVER commit real secrets)
+.env
+*.env
+!.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+.dist/
+.cache/
+*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database / data files
+*.db
+*.sqlite
+*.sqlite3
+models/*.pkl
+models/*.joblib
+models/*.h5
+data/*.csv
+data/*.parquet
+
+# Redis dump
+dump.rdb
